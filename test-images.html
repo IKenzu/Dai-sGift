@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧪 Test de Imágenes - Stray Kids</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0a0a0a;
+            color: white;
+            padding: 20px;
+        }
+        .test-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .image-test {
+            margin: 20px 0;
+            padding: 20px;
+            border: 2px solid #87CEEB;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .image-test img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 10px 0;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .success { background: #4CAF50; }
+        .error { background: #f44336; }
+        .loading { background: #2196F3; }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🧪 Test de Imágenes - Stray Kids</h1>
+        <p>Esta página verifica que todas las imágenes se carguen correctamente.</p>
+        
+        <div class="image-test">
+            <h3>Imagen 1.jpg - Bang Chan</h3>
+            <img src="images/1.jpg" alt="Bang Chan" onload="markLoaded(this, '1.jpg')" onerror="markError(this, '1.jpg')">
+            <div id="status-1" class="status loading">Cargando...</div>
+        </div>
+        
+        <div class="image-test">
+            <h3>Imagen 2.jpg - Lee Know</h3>
+            <img src="images/2.jpg" alt="Lee Know" onload="markLoaded(this, '2.jpg')" onerror="markError(this, '2.jpg')">
+            <div id="status-2" class="status loading">Cargando...</div>
+        </div>
+        
+        <div class="image-test">
+            <h3>Imagen 3.jpg - Changbin</h3>
+            <img src="images/3.jpg" alt="Changbin" onload="markLoaded(this, '3.jpg')" onerror="markError(this, '3.jpg')">
+            <div id="status-3" class="status loading">Cargando...</div>
+        </div>
+        
+        <div class="image-test">
+            <h3>Imagen 4.jpg - Hyunjin</h3>
+            <img src="images/4.jpg" alt="Hyunjin" onload="markLoaded(this, '4.jpg')" onerror="markError(this, '4.jpg')">
+            <div id="status-4" class="status loading">Cargando...</div>
+        </div>
+        
+        <div class="image-test">
+            <h3>Imagen 5.jpg - Han</h3>
+            <img src="images/5.jpg" alt="Han" onload="markLoaded(this, '5.jpg')" onerror="markError(this, '5.jpg')">
+            <div id="status-5" class="status loading">Cargando...</div>
+        </div>
+        
+        <div class="image-test">
+            <h3>Imagen 6.jpg - Felix</h3>
+            <img src="images/6.jpg" alt="Felix" onload="markLoaded(this, '6.jpg')" onerror="markError(this, '6.jpg')">
+            <div id="status-6" class="status loading">Cargando...</div>
+        </div>
+        
+        <div class="image-test">
+            <h3>Imagen 7.jpg - Seungmin</h3>
+            <img src="images/7.jpg" alt="Seungmin" onload="markLoaded(this, '7.jpg')" onerror="markError(this, '7.jpg')">
+            <div id="status-7" class="status loading">Cargando...</div>
+        </div>
+        
+        <div class="image-test">
+            <h3>Imagen 8.jpg - I.N</h3>
+            <img src="images/8.jpg" alt="I.N" onload="markLoaded(this, '8.jpg')" onerror="markError(this, '8.jpg')">
+            <div id="status-8" class="status loading">Cargando...</div>
+        </div>
+        
+        <div class="image-test">
+            <h3>Imagen 9.jpg - Especial</h3>
+            <img src="images/9.jpg" alt="Especial" onload="markLoaded(this, '9.jpg')" onerror="markError(this, '9.jpg')">
+            <div id="status-9" class="status loading">Cargando...</div>
+        </div>
+        
+        <div class="image-test">
+            <h3>📊 Resumen del Test</h3>
+            <div id="summary" class="status loading">Verificando imágenes...</div>
+        </div>
+    </div>
+
+    <script>
+        let loadedCount = 0;
+        let errorCount = 0;
+        const totalImages = 9;
+        
+        function markLoaded(img, filename) {
+            const status = document.getElementById(`status-${filename.split('.')[0]}`);
+            status.textContent = `✅ ${filename} cargada correctamente`;
+            status.className = 'status success';
+            loadedCount++;
+            updateSummary();
+        }
+        
+        function markError(img, filename) {
+            const status = document.getElementById(`status-${filename.split('.')[0]}`);
+            status.textContent = `❌ Error al cargar ${filename}`;
+            status.className = 'status error';
+            errorCount++;
+            updateSummary();
+        }
+        
+        function updateSummary() {
+            const summary = document.getElementById('summary');
+            if (loadedCount + errorCount === totalImages) {
+                if (errorCount === 0) {
+                    summary.textContent = `🎉 ¡Perfecto! Todas las ${loadedCount} imágenes se cargaron correctamente.`;
+                    summary.className = 'status success';
+                } else {
+                    summary.textContent = `⚠️ ${loadedCount} imágenes cargadas, ${errorCount} con errores.`;
+                    summary.className = 'status error';
+                }
+            } else {
+                summary.textContent = `⏳ Progreso: ${loadedCount + errorCount}/${totalImages} imágenes verificadas`;
+                summary.className = 'status loading';
+            }
+        }
+        
+        // Timeout para imágenes que no cargan
+        setTimeout(() => {
+            for (let i = 1; i <= totalImages; i++) {
+                const status = document.getElementById(`status-${i}`);
+                if (status.classList.contains('loading')) {
+                    status.textContent = `⏰ Timeout: Imagen ${i}.jpg no respondió`;
+                    status.className = 'status error';
+                    errorCount++;
+                }
+            }
+            updateSummary();
+        }, 10000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "name": "stray-kids-birthday-website",
+  "version": "1.0.0",
+  "description": "Un sitio web especial de cumpleaños con tema de Stray Kids, creado con amor para una fanática STAY",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000",
+    "open": "start index.html"
+  },
+  "keywords": [
+    "stray-kids",
+    "birthday",
+    "website",
+    "fan",
+    "kpop",
+    "responsive",
+    "interactive"
+  ],
+  "author": "Tu amigo/a especial",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/stray-kids-birthday-website"
+  },
+  "bugs": {
+    "url": "https://github.com/username/stray-kids-birthday-website/issues"
+  },
+  "homepage": "https://username.github.io/stray-kids-birthday-website",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

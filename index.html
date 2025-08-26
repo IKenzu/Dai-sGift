@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉 ¡Feliz Cumpleaños! Daiii 🎉</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-star"></i>
+                <span>STAY</span>
+            </div>
+            <div class="birthday-text">
+                <h1>🎂 ¡FELIZ CUMPLEAÑOS! 🎂</h1>
+                <p class="subtitle">Espero te guste este detalle, Dai. Que lo hayas pasado genial y que tengas un excelente cumpleaños. Junto con tu familia, Honey y muchas cosas
+                    sin fin. La cancion funciona y los detalles de la pagina igual.
+                </p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-content">
+                    <div class="skz-logo">
+                        <span class="skz-text">STRAY KIDS</span>
+                        <div class="skz-symbol">SKZ</div>
+                    </div>
+                    <div class="birthday-message">
+                        <h2>¡Que este día esté lleno de</h2>
+                        <div class="rotating-text">
+                            <span>Música</span>
+                            <span>Diversión</span>
+                            <span>Amor</span>
+                            <span>STAY</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-elements">
+                    <div class="floating-item" data-speed="2">🎵</div>
+                    <div class="floating-item" data-speed="1.5">⭐</div>
+                    <div class="floating-item" data-speed="3">💙</div>
+                    <div class="floating-item" data-speed="2.5">💚</div>
+                    <div class="floating-item" data-speed="1">🎉</div>
+                    <div class="floating-image" data-speed="2.2">
+                        <img src="images/9.jpg" alt="SKZ Special" class="floating-skz">
+                    </div>
+                    <div class="floating-image" data-speed="1.8">
+                        <img src="images/2.jpg" alt="STAY" class="floating-stay">
+                    </div>
+                    <div class="floating-image" data-speed="3.1">
+                        <img src="images/5.jpg" alt="Diamond" class="floating-diamond">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Boynextdoor Section -->
+            <section class="song-section">
+                <div class="song-card">
+                    <div class="song-header">
+                        <h3>🎵 Tu Canción Favorita 🎵</h3>
+                        <div class="music-note">♪</div>
+                    </div>
+                    <div class="song-content">
+                        <h4>BOYNEXTDOOR - Nice Guy</h4>
+                        <p>"La canción que te hace sonreír cada día"</p>
+                        <div class="song-quote">
+                            <blockquote>"I'm a nice guy, I'm a nice guy"</blockquote>
+                        </div>
+                        <div class="play-button" id="playButton">
+                            <i class="fas fa-play"></i>
+                            <span>Reproducir</span>
+                        </div>
+                        <div class="youtube-link">
+                            <a href="https://www.youtube.com/watch?v=HJlc_tFkB3M" target="_blank" class="youtube-btn">
+                                <i class="fab fa-youtube"></i>
+                                <span>Ver en YouTube</span>
+                            </a>
+                        </div>
+                        <audio id="songAudio" preload="auto">
+                            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                            Tu navegador no soporta el elemento de audio.
+                        </audio>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stray Kids Gallery -->
+            <section class="gallery-section">
+                <h3>📸 Galería STAY 📸</h3>
+                <div class="gallery-container">
+                    <div class="gallery-item" data-member="bangchan">
+                        <div class="gallery-image">
+                            <img src="images/1.jpg" alt="Bang Chan - Leader & Producer" loading="lazy">
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Bang Chan</h4>
+                            <p>Leader & Producer</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-member="leeknow">
+                        <div class="gallery-image">
+                            <img src="images/2.jpg" alt="Lee Know - Main Dancer" loading="lazy">
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Lee Know</h4>
+                            <p>Main Dancer</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-member="changbin">
+                        <div class="gallery-image">
+                            <img src="images/3.jpg" alt="Changbin - Main Rapper" loading="lazy">
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Changbin</h4>
+                            <p>Main Rapper</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-member="hyunjin">
+                        <div class="gallery-image">
+                            <img src="images/4.jpg" alt="Hyunjin - Main Dancer & Visual" loading="lazy">
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Hyunjin</h4>
+                            <p>Main Dancer & Visual</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-member="han">
+                        <div class="gallery-image">
+                            <img src="images/5.jpg" alt="Han - Main Rapper" loading="lazy">
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Han</h4>
+                            <p>Main Rapper</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-member="felix">
+                        <div class="gallery-image">
+                            <img src="images/6.jpg" alt="Felix - Main Dancer" loading="lazy">
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Felix</h4>
+                            <p>Main Dancer</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-member="seungmin">
+                        <div class="gallery-image">
+                            <img src="images/7.jpg" alt="Seungmin - Main Vocalist" loading="lazy">
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>Seungmin</h4>
+                            <p>Main Vocalist</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-member="in">
+                        <div class="gallery-image">
+                            <img src="images/8.jpg" alt="I.N - Maknae & Vocalist" loading="lazy">
+                        </div>
+                        <div class="gallery-overlay">
+                            <h4>I.N</h4>
+                            <p>Maknae & Vocalist</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stray Kids Facts -->
+            <section class="facts-section">
+                <h3>✨ Datos Curiosos de STRAY KIDS ✨</h3>
+                <div class="facts-grid">
+                    <div class="fact-card" data-aos="fade-up">
+                        <div class="fact-icon">🎭</div>
+                        <h4>8 Miembros</h4>
+                        <p>Bang Chan, Lee Know, Changbin, Hyunjin, Han, Felix, Seungmin, I.N</p>
+                    </div>
+                    <div class="fact-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="fact-icon">🏆</div>
+                        <h4>Debut</h4>
+                        <p>25 de marzo de 2018 con "District 9"</p>
+                    </div>
+                    <div class="fact-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="fact-icon">💎</div>
+                        <h4>Fandom</h4>
+                        <p>STAY - "We're here to stay"</p>
+                    </div>
+                    <div class="fact-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="fact-icon">🎨</div>
+                        <h4>Concepto</h4>
+                        <p>JYP Entertainment - "Self-Producing Idol Group"</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interactive Elements -->
+            <section class="interactive-section">
+                <h3>🎮 ¡Juega con STAY! 🎮</h3>
+                <div class="interactive-grid">
+                    <div class="interactive-card">
+                        <h4>🎯 Encuentra a SKZ</h4>
+                        <div class="game-area">
+                            <div class="skz-member" data-member="bangchan">BC</div>
+                            <div class="skz-member" data-member="leeknow">LK</div>
+                            <div class="skz-member" data-member="changbin">CB</div>
+                            <div class="skz-member" data-member="hyunjin">HJ</div>
+                        </div>
+                        <p>¡Toca a los miembros para descubrirlos!</p>
+                    </div>
+                    <div class="interactive-card">
+                        <h4>🎨 Colorea tu día</h4>
+                        <div class="color-palette">
+                            <div class="color-btn" data-color="#87CEEB" style="background: #87CEEB;"></div>
+                            <div class="color-btn" data-color="#7FFFD4" style="background: #7FFFD4;"></div>
+                            <div class="color-btn" data-color="#FFB6C1" style="background: #FFB6C1;"></div>
+                            <div class="color-btn" data-color="#DDA0DD" style="background: #DDA0DD;"></div>
+                        </div>
+                        <p>¡Cambia los colores de la página!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Birthday Wishes -->
+            <section class="wishes-section">
+                <div class="wishes-container">
+                    <h3>💝 Mis Deseos para Ti 💝</h3>
+                    <div class="wish-messages">
+                        <div class="wish-message active">
+                            <p>"Que cada día de tu vida esté lleno de la energía y pasión que tiene Stray Kids"</p>
+                        </div>
+                        <div class="wish-message">
+                            <p>"Que encuentres tu 'Boynextdoor' en la vida y que siempre tengas música que te haga feliz"</p>
+                        </div>
+                        <div class="wish-message">
+                            <p>"Que seas tan brillante como las estrellas y tan especial como eres para mí"</p>
+                        </div>
+                        <div class="wish-message">
+                            <p>"¡Que este año esté lleno de momentos STAY y mucha felicidad!"</p>
+                        </div>
+                    </div>
+                    <div class="wish-nav">
+                        <button class="wish-btn active" data-wish="0"></button>
+                        <button class="wish-btn" data-wish="1"></button>
+                        <button class="wish-btn" data-wish="2"></button>
+                        <button class="wish-btn" data-wish="3"></button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-heart"></i>
+                    <span>Made with ❤️ for you</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+                <p class="footer-text">¡Que tengas el mejor cumpleaños de tu vida! 🎉</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Confetti Container -->
+    <div class="confetti-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
